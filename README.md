@@ -12,18 +12,26 @@ ToolsPro Hub is an all-in-one app of everyday tools, designed to be clean, fast 
 - Currencies: live exchange rates and charts
 - Moments: dates, countdowns, milestones and age
 - Petal: a private cycle and period tracker
+- Bump: a private pregnancy companion, with Heal for mood check-ins and small wins
 - Compass: places, altitude, level and Qibla
 - Units: converters, kitchen, prices and room estimates
+- Three home looks (bubbles, glass tiles or live tiles) and home-screen widgets on iOS 17 and later
 
 ## 🔒 Privacy Policy
 
-_Last updated: 18 November 2026_
+_Last updated: 30 November 2026_
 
 ToolsPro Hub respects your privacy. In short: no accounts, no ads, no tracking, and no data is collected or shared.
 
-**What stays on your device.** Everything you enter, such as loans, holdings, dates and Moments, saved cities and places, settings, and everything you log in Petal, is stored only on your phone. The app has no servers of its own and the developer cannot see this data. It is not uploaded or shared with anyone. Deleting the app removes it.
+**What stays on your device.** Everything you enter, such as loans, holdings, dates and Moments, saved cities and places, settings, and everything you log in Petal and Bump, is stored only on your phone. The app has no servers of its own and the developer cannot see this data. It is not uploaded or shared with anyone. Deleting the app removes it.
 
 **Petal.** Cycle dates, symptoms and notes you log in Petal stay on your device and are never uploaded. Petal gives estimates only. It is not medical advice and cannot be used to prevent pregnancy. Please talk to a doctor about any health concern.
+
+**Bump and Heal.** Pregnancy dates, scans and tests, notes, and the mood check-ins and small wins you record in Heal stay on your device and are never uploaded. Bump and Heal are not medical advice and do not replace a doctor, midwife or counsellor. If you feel unwell or unsafe, contact a healthcare professional or local emergency services. Heal can list helplines for your country. Tapping a number opens your phone’s dialler, and the “tell someone” option opens your Messages app with text you can edit. The app does not see who you call or message.
+
+**Read-aloud.** If you tap “Hear it” in Heal, the text is read out by your device’s built-in iOS speech voice. This happens on your phone. No audio or text is sent to us or to any other service.
+
+**Widgets.** Home-screen widgets (iOS 17 and later) show a few details, such as world clocks, a loan summary or your pregnancy week. They read from storage shared between the app and its widget on your phone only. Nothing is sent anywhere. Anyone who can see your Home Screen can see what a widget shows, so only add a widget you are comfortable having on display.
 
 **Currency rates.** The Currencies tool downloads public exchange rates from public rate services. These requests contain only currency codes and dates, never personal information. As with any internet request, those services can see your device's IP address.
 
