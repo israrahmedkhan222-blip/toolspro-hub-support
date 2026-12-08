@@ -1,0 +1,7 @@
+{
+  "_help": "Remote control for ToolsPro Hub. Edit, commit, push: phones pick it up within about 30 minutes (or when the app is reopened). Unknown keys are ignored. Penny: missing part = on, present part = on only where true. Themes/languages: names listed in off are hidden (web and en can never be hidden). About: replace a line by its name in AboutText (meTitle, meP1, meP2, ideaTitle, ideaP1..ideaP5, studioTitle, studioP1, studioP2, chipFree, chipNoAds, chipNoAccount, chipOnPhone, contactTitle, contactBody); give a string for all languages or an object like {\"en\": \"...\", \"hi\": \"...\"}.",
+  "penny": { "ask": true, "voice": true },
+  "themes": { "off": [] },
+  "languages": { "off": [] },
+  "about": {}
+}
