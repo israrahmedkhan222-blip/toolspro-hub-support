@@ -19,11 +19,11 @@ ToolsPro Hub is an all-in-one app of everyday tools, designed to be clean, fast 
 
 ## 🔒 Privacy Policy
 
-_Last updated: 30 November 2026_
+_Last updated: 9 December 2026_
 
 ToolsPro Hub respects your privacy. In short: no accounts, no ads, no tracking, and no data is collected or shared.
 
-**What stays on your device.** Everything you enter, such as loans, holdings, dates and Moments, saved cities and places, settings, and everything you log in Petal and Bump, is stored only on your phone. The app has no servers of its own and the developer cannot see this data. It is not uploaded or shared with anyone. Deleting the app removes it.
+**What stays on your device.** Everything you enter, such as loans, holdings, dates and Moments, saved cities and places, settings, and everything you log in Petal and Bump, is stored only on your phone. The app has no servers of its own that receive what you enter, and the developer cannot see this data. It is not uploaded or shared with anyone. Deleting the app removes it.
 
 **Petal.** Cycle dates, symptoms and notes you log in Petal stay on your device and are never uploaded. Petal gives estimates only. It is not medical advice and cannot be used to prevent pregnancy. Please talk to a doctor about any health concern.
 
@@ -32,6 +32,14 @@ ToolsPro Hub respects your privacy. In short: no accounts, no ads, no tracking, 
 **Read-aloud.** If you tap “Hear it” in Heal, the text is read out by your device’s built-in iOS speech voice. This happens on your phone. No audio or text is sent to us or to any other service.
 
 **Widgets.** Home-screen widgets (iOS 17 and later) show a few details, such as world clocks, a loan summary or your pregnancy week. They read from storage shared between the app and its widget on your phone only. Nothing is sent anywhere. Anyone who can see your Home Screen can see what a widget shows, so only add a widget you are comfortable having on display.
+
+**Penny.** Penny works on your phone, so she works offline. What you type or say to her is never sent to the developer. For requests her own rules don't cover, she may use Apple's on-device language model on iPhones that have one. Earlier lines of your chat with Penny are kept on your phone for 30 days, then deleted. If you tap "Send this to Israr to teach Penny" under a message she did not understand, your email app opens with that message; nothing is sent unless you send it.
+
+**Voice.** If you tap Penny's microphone, your iPhone's speech recognition turns what you say into text. Apple may process the audio. The developer never receives it.
+
+**Settings and Penny's phrase lists.** The app downloads two small public files from this support website (hosted on GitHub Pages): settings such as which themes are offered, and extra phrases and answers for Penny. The requests contain no information about you. As with any website, GitHub can see your device's IP address.
+
+**Update check.** The app asks the App Store whether a newer version exists. The request contains the app's store ID, not information about you. Apple can see your device's IP address.
 
 **Currency rates.** The Currencies tool downloads public exchange rates from public rate services. These requests contain only currency codes and dates, never personal information. As with any internet request, those services can see your device's IP address.
 
