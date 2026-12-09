@@ -6,6 +6,7 @@ ToolsPro Hub is an all-in-one app of everyday tools, designed to be clean, fast 
 
 ## 📱 App Features
 
+- Penny: type, talk or use Siri to add expenses, convert money, check time zones and units, or open any tool; she asks you to confirm and every change can be undone
 - Loan Planner, with Penny, a built-in helper that explains each option
 - Portfolio: stock profit and average calculators
 - Timezones: world clock, converter and meeting planner
@@ -15,6 +16,7 @@ ToolsPro Hub is an all-in-one app of everyday tools, designed to be clean, fast 
 - Bump: a private pregnancy companion, with Heal for mood check-ins and small wins
 - Compass: places, altitude, level and Qibla
 - Units: converters, kitchen, prices and room estimates
+- Hindi, Spanish, Indonesian, Malay and Chinese, plus English
 - Three home looks (bubbles, glass tiles or live tiles) and home-screen widgets on iOS 17 and later
 
 ## 🔒 Privacy Policy
