@@ -1,12 +1,13 @@
 # ToolsPro Hub – Support
 
-Welcome to the official support page for **ToolsPro Hub**.
+Welcome to the official support page for **ToolsPro Hub** (TPH).
 
 ToolsPro Hub is an all-in-one app of everyday tools, designed to be clean, fast and privacy-friendly.
 
 ## 📱 App Features
 
 - Penny: type, talk or use Siri to add expenses, convert money, check time zones and units, or open any tool; she asks you to confirm and every change can be undone
+- Split: share costs with friends, scan bills, and mark expenses settled (hold an expense, or use Select for several)
 - Loan Planner, with Penny, a built-in helper that explains each option
 - Portfolio: stock profit and average calculators
 - Timezones: world clock, converter and meeting planner

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ToolsPro Hub – Support</title>
-<meta name="description" content="Support and privacy for ToolsPro Hub, the iPhone app with a loan planner, currency converter, world clock, compass and more. No account, no ads, no tracking.">
+<title>ToolsPro Hub (TPH) – Support</title>
+<meta name="description" content="Support and privacy for ToolsPro Hub (TPH), the iPhone app with Penny, a helper you can type or talk to, plus Split for shared expenses, a loan planner, currency converter, world clock, compass and more. No account, no ads, no tracking.">
 <meta name="theme-color" content="#05060b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2334d6b4'/%3E%3Cstop offset='1' stop-color='%239c8bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='%2305060b'/%3E%3Ccircle cx='16' cy='16' r='8' fill='url(%23g)'/%3E%3C/svg%3E">
 
@@ -266,8 +266,8 @@
   <div class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <h1><span>Eight everyday tools.</span> <span>No account.</span> <span>No tracking.</span></h1>
-        <p class="lede">ToolsPro Hub puts a loan planner, currency converter, world clock, compass, a private cycle and pregnancy tracker and more into one iPhone app, with Penny, a helper you can type or talk to. Ask her to add an expense, convert money or open a tool, or say “Hey Siri, ask Penny”. Everything you enter stays on your phone.</p>
+        <h1><span>Everyday tools.</span> <span>No account.</span> <span>No tracking.</span></h1>
+        <p class="lede">ToolsPro Hub (TPH) puts Split for shared expenses, a loan planner, currency converter, world clock, compass, a private cycle and pregnancy tracker and more into one iPhone app, with Penny, a helper you can type or talk to. Ask her to add an expense, convert money or open a tool, or say “Hey Siri, ask Penny”. Everything you enter stays on your phone.</p>
         <div class="actions">
           <a class="btn primary" href="https://apps.apple.com/app/id6757101912">Get it on the App Store</a>
           <a class="btn ghost" href="#help">Get help</a>
@@ -294,6 +294,8 @@
     </div></div>
     <div class="rail" tabindex="0" aria-label="App screenshots, scroll sideways">
       <figure><div class="mini"><img src="assets/home-bubbles.webp" width="540" height="1103" loading="lazy" alt="The ToolsPro Hub bubble home screen with Penny saying hello next to the Magic button"></div><figcaption><b>Every tool, one tidy home</b>Pop a bubble to open any tool. Choose bubbles, glass tiles or live tiles. Penny says hello once, then rests.</figcaption></figure>
+      <figure><div class="mini"><img src="assets/penny-chat.webp" width="540" height="1103" loading="lazy" alt="Penny chat answering currency and time zone questions by typing or voice"></div><figcaption><b>Just tell Penny</b>Type or talk and she fills it in. She shows what she understood and waits for your tap, and every change has Undo.</figcaption></figure>
+      <figure><div class="mini"><img src="assets/split.webp" width="540" height="1103" loading="lazy" alt="Split showing balances, open groups and settled expenses"></div><figcaption><b>Split costs with friends</b>Balances, groups and settle up. Hold an expense to mark it settled, or pick several with Select.</figcaption></figure>
       <figure><div class="mini"><img src="assets/bump.webp" width="540" height="1103" loading="lazy" alt="Bump showing week 14, 177 days to go and the next scan"></div><figcaption><b>Follow your pregnancy</b>Your week, days to go, the next scan or test, and a calendar for what is coming.</figcaption></figure>
       <figure><div class="mini"><img src="assets/bump-heal.webp" width="540" height="1103" loading="lazy" alt="Heal in Bump with a mood check-in and little wins"></div><figcaption><b>Gentle support, when you need it</b>Mood check-ins, small wins and kind prompts. Private, on your phone.</figcaption></figure>
       <figure><div class="mini"><img src="assets/loan-detail.webp" width="540" height="1103" loading="lazy" alt="Loan Planner showing a home loan with monthly payment, total interest and a payoff plan"></div><figcaption><b>Know what a loan really costs</b>Monthly payment, total interest and how much you save by paying early.</figcaption></figure>
@@ -393,6 +395,10 @@
           <div class="ans"><p>No. There’s nothing to sign up for or sign in to. Open the app and use it.</p></div>
         </details>
         <details>
+          <summary>How do I mark a Split expense as settled?</summary>
+          <div class="ans"><p>Open the group, then press and hold an expense, or tap Select at the top to pick several. Tap Mark settled and the app records the payments for you. Settled expenses move to the bottom of the list, can’t be edited, and show a Settled stamp. Press and hold a settled expense and choose Mark as not settled, or tap Undo in the message that appears. You can also tell Penny, for example “mark dinner as settled in Bali trip”.</p></div>
+        </details>
+        <details>
           <summary>What can I ask Penny, and how do I use Siri?</summary>
           <div class="ans"><p>Tap the Penny bar on the home screen, or the microphone beside it, and type or speak a request such as “lunch 12 on Goa 2026” or “how many cups in 500 ml”. Penny shows what she understood and waits for your tap before changing anything, and you can undo it. “What to say” in the chat lists example phrases. With Siri or Shortcuts you can say “Open currency in ToolsPro Hub” or ask Penny, and her name works as an alternative app name.</p></div>
         </details>
@@ -439,6 +445,7 @@
 <script>
 (function () {
   var TOOLS = [
+    { id: 'split',     name: 'Split',        img: 'split',      c: '#7ed957', c2: '#34d6b4', text: 'Share costs with friends, scan bills and see who owes whom. Press and hold an expense to mark it settled, or tap Select to settle several at once. Undo is one tap away.' },
     { id: 'loan',      name: 'Loan Planner', img: 'loan-list',  c: '#5aa2ff', c2: '#7d8cff', text: 'Compare monthly payments, see the interest, and test paying off early. Penny explains each option as you go.' },
     { id: 'portfolio', name: 'Portfolio',    img: 'portfolio',  c: '#43d3ee', c2: '#5aa2ff', text: 'Track stock holdings, profit and average cost, and size a trade before you place it.' },
     { id: 'timezones', name: 'Timezones',    img: 'tz-meet',    c: '#34d6b4', c2: '#43d3ee', text: 'A world clock, a converter and a meeting planner that shows who is awake.' },
