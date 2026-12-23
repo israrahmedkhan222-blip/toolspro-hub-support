@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ToolsPro Hub (TPH) – Support</title>
-<meta name="description" content="Support and privacy for ToolsPro Hub (TPH), the iPhone app with Penny, a helper you can type or talk to, plus Split for shared expenses, a loan planner, currency converter, world clock, compass and more. No account, no ads, no tracking.">
+<meta name="description" content="Support and privacy for ToolsPro Hub (TPH), the iPhone and Android app with Penny, a helper you can type or talk to, plus Split for shared expenses, a loan planner, currency converter, world clock, compass and more. No account, no ads, no tracking.">
 <meta name="theme-color" content="#05060b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2334d6b4'/%3E%3Cstop offset='1' stop-color='%239c8bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='%2305060b'/%3E%3Ccircle cx='16' cy='16' r='8' fill='url(%23g)'/%3E%3C/svg%3E">
 
@@ -168,6 +168,13 @@
   .rail figcaption { margin-top: .9rem; font-size: .95rem; line-height: 1.5; color: #c3cde6; padding-right: .5rem; }
   .rail figcaption b { display: block; color: var(--text); font: 650 1.02rem/1.35 var(--font); margin-bottom: .15rem; }
 
+  /* Promo videos */
+  .videos { display: flex; flex-wrap: wrap; gap: 2rem; }
+  .videos figure { margin: 0; width: min(300px, 100%); }
+  .videos video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 28px; background: #05060b; box-shadow: 0 0 0 1px rgba(255,255,255,.12), 0 28px 60px -24px rgba(0,0,0,.8); }
+  .videos figcaption { margin-top: .9rem; font-size: .95rem; line-height: 1.5; color: #c3cde6; }
+  .videos figcaption b { display: block; color: var(--text); font: 650 1.02rem/1.35 var(--font); }
+
   /* Privacy */
   .privacy-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1.4rem; }
   .panel {
@@ -267,9 +274,10 @@
     <div class="wrap">
       <div class="hero-copy">
         <h1><span>Everyday tools.</span> <span>No account.</span> <span>No tracking.</span></h1>
-        <p class="lede">ToolsPro Hub (TPH) puts Split for shared expenses, a loan planner, currency converter, world clock, compass, a private cycle and pregnancy tracker and more into one iPhone app, with Penny, a helper you can type or talk to. Ask her to add an expense, convert money or open a tool, or say “Hey Siri, ask Penny”. Everything you enter stays on your phone.</p>
+        <p class="lede">ToolsPro Hub (TPH) puts Split for shared expenses, a loan planner, currency converter, world clock, compass, a private cycle and pregnancy tracker and more into one app for iPhone and Android, with Penny, a helper you can type or talk to. Ask her to add an expense, convert money or open a tool, or on iPhone say “Hey Siri, ask Penny”. Everything you enter stays on your phone.</p>
         <div class="actions">
           <a class="btn primary" href="https://apps.apple.com/app/id6757101912">Get it on the App Store</a>
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.israrahmedkhan.toolsprohub">Get it on Google Play</a>
           <a class="btn ghost" href="#help">Get help</a>
         </div>
 
@@ -305,6 +313,25 @@
       <figure><div class="mini"><img src="assets/tz-world.webp" width="540" height="1103" loading="lazy" alt="World clock showing several cities with day and night"></div><figcaption><b>A world clock that shows day and night</b>Add the cities you call, then convert or plan a meeting.</figcaption></figure>
       <figure><div class="mini"><img src="assets/rates-chart.webp" width="540" height="1103" loading="lazy" alt="Currency history chart for a pair of currencies"></div><figcaption><b>Rates with history</b>Check a currency over time before you exchange.</figcaption></figure>
       <figure><div class="mini"><img src="assets/units.webp" width="540" height="1103" loading="lazy" alt="Units tool with converters, kitchen measures and price comparison"></div><figcaption><b>Units for the kitchen and the room</b>Converters, kitchen measures, unit prices and room estimates.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="watch" aria-labelledby="watch-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="watch-h">See it in action</h2>
+        <p>Two short tours of the app. No sound needed.</p>
+      </div>
+      <div class="videos">
+        <figure>
+          <video controls playsinline muted preload="none" width="1080" height="1920" poster="assets/promo-30s.jpg" src="assets/promo-30s.mp4" aria-label="30-second tour of ToolsPro Hub, no sound"></video>
+          <figcaption><b>The 30-second tour</b>Home, Split, loans, currencies, time zones, widgets, Penny and themes.</figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline muted preload="none" width="1080" height="1920" poster="assets/promo-15s.jpg" src="assets/promo-15s.mp4" aria-label="15-second tour of ToolsPro Hub, no sound"></video>
+          <figcaption><b>The 15-second version</b>Split, loans, time zones, widgets and Penny.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -438,7 +465,7 @@
 <footer>
   <div class="wrap">
     <div><strong>Made by Tinyforge Studio</strong><br>© 2025–2026 Israr Ahmed Khan. All rights reserved.</div>
-    <div><a href="https://apps.apple.com/app/id6757101912">App Store</a> &nbsp;&nbsp; <a href="https://github.com/israrahmedkhan222-blip/toolspro-hub-support#-privacy-policy">Privacy policy</a> &nbsp;&nbsp; <a href="mailto:toolsprohubsupport@gmail.com?subject=ToolsPro%20Hub%20support">Contact</a></div>
+    <div><a href="https://apps.apple.com/app/id6757101912">App Store</a> &nbsp;&nbsp; <a href="https://play.google.com/store/apps/details?id=com.israrahmedkhan.toolsprohub">Google Play</a> &nbsp;&nbsp; <a href="https://github.com/israrahmedkhan222-blip/toolspro-hub-support#-privacy-policy">Privacy policy</a> &nbsp;&nbsp; <a href="mailto:toolsprohubsupport@gmail.com?subject=ToolsPro%20Hub%20support">Contact</a></div>
   </div>
 </footer>
 
