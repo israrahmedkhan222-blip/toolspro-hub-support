@@ -4,6 +4,8 @@ Welcome to the official support page for **ToolsPro Hub** (TPH).
 
 ToolsPro Hub is an all-in-one app of everyday tools, designed to be clean, fast and privacy-friendly.
 
+**Get the app:** [App Store](https://apps.apple.com/app/id6757101912) · [Google Play](https://play.google.com/store/apps/details?id=com.israrahmedkhan.toolsprohub)
+
 ## 📱 App Features
 
 - Penny: type, talk or use Siri to add expenses, convert money, check time zones and units, or open any tool; she asks you to confirm and every change can be undone
